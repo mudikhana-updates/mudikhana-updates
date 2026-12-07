@@ -1,8 +1,8 @@
 {
+    "versionName":  "1.1.2",
+    "sha256":  "17d5b3f8c2191783980162a31aeffad352700530d07223fc9c0e88a97739c527",
+    "versionCode":  6,
     "updateAvailable":  true,
-    "versionCode":  5,
-    "versionName":  "1.1.1",
-    "apkUrl":  "https://github.com/mudikhana-updates/mudikhana-updates/releases/download/v1.1.1/app-release.apk",
-    "sha256":  "42a7044b23c3db3f8fa16e43193767c0d9d3c72fbb7625defb19bd0a126472a9",
-    "releaseNotes":  "Added shop profile settings, shopkeeper photo selection, and optional app PIN lock."
+    "releaseNotes":  "Product inventory and shop profile update; strengthened PIN verification; secure in-app updater; optimized Android ARM64 package.",
+    "apkUrl":  "https://github.com/mudikhana-updates/mudikhana-updates/releases/download/v1.1.2/app-release.apk"
 }
